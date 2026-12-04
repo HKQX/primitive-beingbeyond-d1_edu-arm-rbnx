@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robonix-d1-edu-arm"
+version = "0.1.0"
+description = "D1 EDU head-arm primitive"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.10", "grpcio>=1.76", "beingbeyond-d1-edu-sdk"]
+
+[tool.setuptools.packages.find]
+include = ["d1_arm*"]
