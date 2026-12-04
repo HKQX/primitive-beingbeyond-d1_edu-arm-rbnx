@@ -1,0 +1,9 @@
+# Python 3.10. Versions match the verified Jetson deployment venv (venv-py310).
+# beingbeyond_d1_edu_sdk and robonix_api are NOT pip-installable here: install
+# the vendor SDK wheel, and run with PYTHONPATH pointing at `rbnx path robonix-api`
+# (scripts/build.sh and scripts/start.sh do this via RBNX_BIN).
+numpy>=1.26
+scipy>=1.15
+grpcio==1.80.0
+grpcio-tools==1.76.0
+protobuf==6.33.6
